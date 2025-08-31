@@ -110,16 +110,4 @@ The system includes admin authentication for recipe management. Only authenticat
 - Delete recipes
 - Access the admin dashboard
 
-## 📸 Screenshots
-
-The application includes sample recipe images in the `public/images/` directory showcasing various dishes and cooking styles.
-
-
-## 👨‍💻 Author
-
-**Ibrahim Hany**
-- GitHub: [@ibrahimhanyattia](https://github.com/ibrahimhanyattia)
-
----
-
-Built with ❤️ using Laravel Framework
+-----
